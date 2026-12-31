@@ -6,6 +6,23 @@ A product case study and PRD by **Yashraj Tokas**, written during the Product Ma
 
 ---
 
+## The story in 10 slides
+
+<p>
+<img src="assets/slides/slide-01.png" width="32%" alt="Slide 1">
+<img src="assets/slides/slide-02.png" width="32%" alt="Slide 2">
+<img src="assets/slides/slide-03.png" width="32%" alt="Slide 3">
+<img src="assets/slides/slide-04.png" width="32%" alt="Slide 4">
+<img src="assets/slides/slide-05.png" width="32%" alt="Slide 5">
+<img src="assets/slides/slide-06.png" width="32%" alt="Slide 6">
+<img src="assets/slides/slide-07.png" width="32%" alt="Slide 7">
+<img src="assets/slides/slide-08.png" width="32%" alt="Slide 8">
+<img src="assets/slides/slide-09.png" width="32%" alt="Slide 9">
+<img src="assets/slides/slide-10.png" width="32%" alt="Slide 10">
+</p>
+
+---
+
 ## The problem in one line
 
 One wrong digit in a UPI ID and the money is gone. There's no undo button, and getting it back means chasing the person you paid, your bank, NPCI and maybe the RBI Ombudsman, with no clear idea who has your case or what happens next.
